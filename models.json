@@ -1,0 +1,11 @@
+{
+  "list": [
+    {
+      "name": "claude-haiku-5-5",
+      "display_name": "DeepSeek v4.1 Flash (через шлюз)",
+      "labelOverride": "DeepSeek v4.1 Flash (через шлюз)",
+      "context_length": 1048576,
+      "max_input_tokens": 1048576
+    }
+  ]
+}
