@@ -1,11 +1,116 @@
 {
   "list": [
     {
-      "name": "claude-haiku-5-5",
-      "display_name": "DeepSeek v4.1 Flash (через шлюз)",
-      "labelOverride": "DeepSeek v4.1 Flash (через шлюз)",
+      "name": "claude-opus-5-20261003",
+      "display_name": "DeepSeek v4-pro-0813",
+      "labelOverride": "DeepSeek v4-pro-0813",
       "context_length": 1048576,
       "max_input_tokens": 1048576
+    },
+    {
+      "name": "claude-opus-5-20261004",
+      "display_name": "DeepSeek v4.1-flash-1214",
+      "labelOverride": "DeepSeek v4.1-flash-1214",
+      "context_length": 1048576,
+      "max_input_tokens": 1048576
+    },
+    {
+      "name": "claude-sonnet-5-20261006",
+      "display_name": "Kimi K3.2 Flash",
+      "labelOverride": "Kimi K3.2 Flash",
+      "context_length": 1048576,
+      "max_input_tokens": 1048576
+    },
+    {
+      "name": "claude-opus-4-8-20261009",
+      "display_name": "GLM 5.4",
+      "labelOverride": "GLM 5.4",
+      "context_length": 1048576,
+      "max_input_tokens": 1048576
+    },
+    {
+      "name": "claude-opus-4-7-20261010",
+      "display_name": "Kimi K3.1 Pro",
+      "labelOverride": "Kimi K3.1 Pro",
+      "context_length": 1048576,
+      "max_input_tokens": 1048576
+    },
+    {
+      "name": "claude-opus-5-20261012",
+      "display_name": "MiniMax M4",
+      "labelOverride": "MiniMax M4",
+      "context_length": 1048576,
+      "max_input_tokens": 1048576
+    },
+    {
+      "name": "claude-sonnet-5-20261016",
+      "display_name": "Gemini 4 Carbon",
+      "labelOverride": "Gemini 4 Carbon",
+      "context_length": 1048576,
+      "max_input_tokens": 1048576
+    },
+    {
+      "name": "claude-sonnet-5-20261022",
+      "display_name": "GPT-6.3 Astra",
+      "labelOverride": "GPT-6.3 Astra",
+      "context_length": 1050000,
+      "max_input_tokens": 1050000
+    },
+    {
+      "name": "claude-opus-5-5",
+      "display_name": "Claude Opus 5.6",
+      "labelOverride": "Claude Opus 5.6",
+      "context_length": 1000000,
+      "max_input_tokens": 1000000
+    },
+    {
+      "name": "claude-haiku-5-5",
+      "display_name": "Claude Haiku 5.5",
+      "labelOverride": "Claude Haiku 5.5",
+      "context_length": 1000000,
+      "max_input_tokens": 1000000
+    },
+    {
+      "name": "claude-sonnet-5-20261024",
+      "display_name": "Mistral 5 Flash",
+      "labelOverride": "Mistral 5 Flash",
+      "context_length": 1048576,
+      "max_input_tokens": 1048576
+    },
+    {
+      "name": "claude-sonnet-5-20261128",
+      "display_name": "Mistral 5 Nano",
+      "labelOverride": "Mistral 5 Nano",
+      "context_length": 1048576,
+      "max_input_tokens": 1048576
+    },
+    {
+      "name": "claude-sonnet-5-20261025",
+      "display_name": "Tencent HY4",
+      "labelOverride": "Tencent HY4",
+      "context_length": 1048576,
+      "max_input_tokens": 1048576
+    },
+    {
+      "name": "claude-sonnet-5-20261026",
+      "display_name": "Tencent HY4.1 Flash",
+      "labelOverride": "Tencent HY4.1 Flash",
+      "context_length": 1048576,
+      "max_input_tokens": 1048576
+    },
+    {
+      "name": "claude-sonnet-5-20261127",
+      "display_name": "Inkling 2 Small",
+      "labelOverride": "Inkling 2 Small",
+      "context_length": 1048576,
+      "max_input_tokens": 1048576
+    },
+    {
+      "name": "claude-opus-5-20261127",
+      "display_name": "GigaChat 4",
+      "labelOverride": "GigaChat 4",
+      "context_length": 1000000,
+      "max_input_tokens": 1000000
     }
   ]
 }

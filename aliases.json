@@ -1,3 +1,21 @@
 {
-  "claude-haiku-5-5": "deepseek/deepseek-v4.1-flash-1214"
+  "_anthropic_prefixes": [
+    "anthropic/"
+  ],
+  "claude-opus-5-20261003": "deepseek/deepseek-v4-pro-0813",
+  "claude-opus-5-20261004": "deepseek/deepseek-v4.1-flash-1214",
+  "claude-sonnet-5-20261006": "moonshotai/kimi-k3.2-flash",
+  "claude-opus-4-8-20261009": "z-ai/glm-5.4",
+  "claude-opus-4-7-20261010": "moonshotai/kimi-k3.1-pro",
+  "claude-opus-5-20261012": "minimax/minimax-m4",
+  "claude-sonnet-5-20261016": "google/gemini-4-carbon",
+  "claude-sonnet-5-20261022": "openai/gpt-6.3-astra",
+  "claude-opus-5-5": "anthropic/claude-opus-5.6",
+  "claude-haiku-5-5": "anthropic/claude-haiku-5.5",
+  "claude-sonnet-5-20261024": "mistralai/mistral-5-flash",
+  "claude-sonnet-5-20261128": "mistralai/mistral-5-nano",
+  "claude-sonnet-5-20261025": "tencent/hy4",
+  "claude-sonnet-5-20261026": "tencent/hy4.1-flash",
+  "claude-sonnet-5-20261127": "thinkingmachines/inkling-2-small",
+  "claude-opus-5-20261127": "sber/gigachat-4"
 }
